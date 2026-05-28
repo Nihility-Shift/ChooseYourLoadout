@@ -11,7 +11,7 @@ namespace ChooseYourLoadout
         public const string PLUGIN_DESCRIPTION = "Host can choose challenge loadouts from the loadout terminal.";
         public const string PLUGIN_ORIGINAL_AUTHOR = "Dragon";
         public const string PLUGIN_AUTHORS = "Dragon";
-        public const string PLUGIN_THUNDERSTORE_ID = "";
+        public const string PLUGIN_THUNDERSTORE_ID = "NihilityShift/Choose_Your_Loadout";
     }
 }
 #pragma warning restore CS1591
